@@ -32,7 +32,7 @@ evaluating risk continuously, firing on clinical events, not a cron schedule.
 
 ## The Real Problem
 
-I spent 14 years architecting clinical workflows across enterprise Epic health systems. At Beaumont Health, I coordinated workflows for **17,000 births per year** — and I watched the same gap exist at every site:
+I spent 14 years architecting clinical workflows across enterprise Epic health systems, including high-volume labor and delivery programs — and I watched the same gap exist at every site:
 
 > **Epic's PPH risk scoring is a batch job.** It runs every 10–15 minutes. 30+ static rules, manually maintained by clinical informatics. When a patient's risk profile changes intrapartum — chorioamnionitis, prolonged labor, operative delivery — the system doesn't know until the next poll cycle.
 
@@ -262,6 +262,6 @@ If you're a women's health tech founder navigating EHR integrations, prior auth 
 
 *Part of The Faulkner Group's healthcare agentic AI portfolio → [github.com/jsfaulkner86](https://github.com/jsfaulkner86)*
 
-*Built from 14 years of Epic enterprise health system work — 17,000 births/year coordinated, now codified in Python.*
+*Built from 14 years of Epic enterprise health system work, now codified in Python.*
 
 </div>
